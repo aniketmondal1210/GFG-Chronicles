@@ -1,4 +1,3 @@
-Markdown
 # Print Array Elements with For-Each Loop
 
 ## Problem Description
